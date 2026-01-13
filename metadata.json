@@ -1,0 +1,5 @@
+{
+  "name": "VetCare AI Chatbot SDK",
+  "description": "A sophisticated, embeddable veterinary assistant that handles pet-related inquiries and coordinates appointment bookings using Gemini AI.",
+  "requestFramePermissions": []
+}
